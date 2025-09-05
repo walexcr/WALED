@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waleed Ahmed - Graphic Designer & Color Separation Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #1a1a1a;
+            color: #f0f0f0;
+        }
+
+        .golden-accent {
+            color: #d4af37;
+        }
+
+        .golden-accent-bg {
+            background-color: #d4af37;
+        }
+
+        .profile-pic {
+            border: 2px solid #d4af37;
+            border-radius: 50%;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        .section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+
+        .section.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .skill-item {
+            transition: all 0.3s ease;
+        }
+
+        .skill-item:hover {
+            background-color: #d4af37;
+            transform: translateY(-5px);
+        }
+
+        .portfolio-item {
+            transition: all 0.3s ease;
+        }
+
+        .portfolio-item:hover {
+            transform: scale(1.05);
+        }
+
+        .contact-link {
+            transition: all 0.3s ease;
+        }
+
+        .contact-link:hover {
+            background-color: #d4af37;
+        }
+
+        @media (max-width: 768px) {
+            .profile-pic {
+                width: 150px;
+                height: 150px;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-900">
+    <header class="text-center py-10 bg-black">
+        <img src="images/waled.jpeg" alt="Waleed Ahmed" class="profile-pic w-40 h-40 mx-auto mb-6">
+        <h1 class="text-4xl font-bold mb-2">Waleed Ahmed</h1>
+        <h2 class="text-xl golden-accent mb-4">Graphic Designer & Screen Printing Color Separation Specialist</h2>
+        <p class="text-lg max-w-lg mx-auto">With over 5 years of experience, I blend creativity with technical precision to craft visually stunning designs and perfect color separations for screen printing. Passionate about turning ideas into vibrant realities.</p>
+    </header>
+
+    <main class="container mx-auto px-4 py-10">
+        <section id="about" class="section mb-12">
+            <h3 class="text-3xl font-semibold golden-accent mb-6 text-center">About Me</h3>
+            <p class="text-center max-w-2xl mx-auto">Born and raised in Egypt, I discovered my passion for design early on. As a dedicated graphic designer and color separation specialist, I specialize in creating visually compelling graphics for screen printing and digital media. My expertise in Photoshop and Illustrator allows me to produce detailed designs, while my knowledge of halftone and color separation techniques ensures flawless results on fabric and paper. When I'm not designing, you'll find me exploring new artistic mediums or experimenting with innovative printing processes.</p>
+        </section>
+
+        <section id="skills" class="section mb-12">
+            <h3 class="text-3xl font-semibold golden-accent mb-6 text-center">Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 max-w-4xl mx-auto">
+                <div class="skill-item bg-gray-800 p-4 rounded-lg text-center">
+                    <span class="text-lg font-medium">Photoshop</span>
+                </div>
+                <div class="skill-item bg-gray-800 p-4 rounded-lg text-center">
+                    <span class="text-lg font-medium">Illustrator</span>
+                </div>
+                <div class="skill-item bg-gray-800 p-4 rounded-lg text-center">
+                    <span class="text-lg font-medium">Color Separation</span>
+                </div>
+                <div class="skill-item bg-gray-800 p-4 rounded-lg text-center">
+                    <span class="text-lg font-medium">Halftone</span>
+                </div>
+                <div class="skill-item bg-gray-800 p-4 rounded-lg text-center">
+                    <span class="text-lg font-medium">Screen Printing</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section mb-12">
+            <h3 class="text-3xl font-semibold golden-accent mb-6 text-center">Portfolio</h3>
+            <div class="portfolio-grid grid gap-4 max-w-6xl mx-auto">
+                <div class="portfolio-item bg-gray-800 rounded-lg overflow-hidden">
+                    <img src="images/pro1.jpeg" alt="Design 1" class="w-full h-64 object-cover">
+                </div>
+                <div class="portfolio-item bg-gray-800 rounded-lg overflow-hidden">
+                    <img src="images/pro2.jpeg" alt="Design 2" class="w-full h-64 object-cover">
+                </div>
+                <div class="portfolio-item bg-gray-800 rounded-lg overflow-hidden">
+                    <img src="images/pro3.jpeg" alt="Design 3" class="w-full h-64 object-cover">
+                </div>
+                <div class="portfolio-item bg-gray-800 rounded-lg overflow-hidden">
+                    <img src="images/pro4.jpeg" alt="Design 4" class="w-full h-64 object-cover">
+                </div>
+                <div class="portfolio-item bg-gray-800 rounded-lg overflow-hidden">
+                    <img src="images/pro5.jpeg" alt="Design 5" class="w-full h-64 object-cover">
+                </div>
+                <div class="portfolio-item bg-gray-800 rounded-lg overflow-hidden">
+                    <img src="images/pro6.jpeg" alt="Design 6" class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section text-center">
+            <h3 class="text-3xl font-semibold golden-accent mb-6">Contact</h3>
+            <p class="mb-4">Phone: <span class="golden-accent">01068480710</span></p>
+            <a href="https://wa.me/201068480710" target="_blank" class="inline-block bg-green-600 text-white px-6 py-3 rounded-lg contact-link font-medium">Chat on WhatsApp</a>
+        </section>
+    </main>
+
+    <script>
+        // Smooth animations on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.section').forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
